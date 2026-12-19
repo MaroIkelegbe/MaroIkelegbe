@@ -17,6 +17,7 @@ I'm a SOC Analyst and the Founder and Editor-in-Chief of CyberSage, a cybersecur
 
 ## Find me
 
+* About me: [thecybersage.com/about/maro](https://thecybersage.com/about/maro)
 * Website: [thecybersage.com](https://thecybersage.com/)
 * Articles: [cybersage.hashnode.dev](https://cybersage.hashnode.dev/)
 * LinkedIn: [Oghenemaro Ikelegbe](https://www.linkedin.com/in/oghenemaro-ikelegbe)
